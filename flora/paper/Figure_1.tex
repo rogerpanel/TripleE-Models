@@ -1,0 +1,51 @@
+\documentclass[border=2pt]{standalone}
+\usepackage[T1]{fontenc}\usepackage{lmodern,tikz}\usetikzlibrary{positioning,arrows.meta,fit,backgrounds,calc}
+\renewcommand{\familydefault}{\sfdefault}
+\definecolor{ink}{HTML}{2B2B2B}\definecolor{a}{HTML}{1F5FA8}\definecolor{b}{HTML}{2A7F62}\definecolor{c}{HTML}{B3541E}\definecolor{d}{HTML}{6A4C93}
+\begin{document}
+\begin{tikzpicture}[font=\scriptsize,text=ink,>={Stealth[length=2mm]},
+ box/.style={draw=#1,fill=#1!7,rounded corners=2pt,align=left,inner sep=4pt,line width=.6pt},
+ step/.style={draw=#1!80,fill=white,rounded corners=1.5pt,align=left,inner sep=3pt,text width=3.72cm,minimum height=.95cm,line width=.45pt},
+ stage/.style={fill=white,inner ysep=1pt,font=\scriptsize\bfseries,text=#1,anchor=west},
+ fl/.style={->,line width=.8pt,draw=ink!75}]
+% A
+\node[stage=a] at (0,0) {A\quad Recordings};
+\node[box=a,text width=6.2cm,anchor=north west] (d1) at (0,-0.30) {\textbf{Microservice data set}\\64 attack runs, 8 attack-free runs, 192 h with operator commands\\System calls of two nodes, client log};
+\node[box=a,text width=6.2cm,anchor=north west] (d2) at (7.05,-0.30) {\textbf{LID-DS 2021, five scenarios}\\619 attack and 5\,155 attack-free recordings\\System calls of one container, network packets};
+% B
+\node[stage=b] at (0,-2.53) {B\quad Preparation};
+\node[box=b,text width=6.2cm,anchor=north west] (p) at (0,-2.80) {\textbf{Windows of 5 s for each container}\\Counts of system calls, failed calls, client requests\\Normalised with attack-free data};
+\node[box=b,text width=6.2cm,anchor=north west] (q) at (7.05,-2.80) {\textbf{Test on the unseen}\\Hold out one exploit or one scenario\\Threshold from training data: one false alarm per hour};
+% C
+\node[stage=c] at (0,-5.00) {C\quad Detectors used as instruments};
+\node[box=c,text width=6.2cm,anchor=north west] (s) at (0,-5.30) {\textbf{Simple:} one-line rule, unseen calls};
+\node[box=c,text width=6.2cm,anchor=north west] (l) at (7.05,-5.30) {\textbf{Learned:} STIDE, isolation forest, logistic regression, random forest};
+% D
+\node[stage=d] at (0,-7.05) {D\quad Audit protocol};
+\node[font=\scriptsize\itshape,anchor=north west] (h1) at (.12,-7.37) {Recording alone};
+\node[font=\scriptsize\itshape,anchor=north west] (h2) at (4.72,-7.37) {With detectors};
+\node[font=\scriptsize\itshape,anchor=north west] (h3) at (9.32,-7.37) {With other actions};
+\node[step=d,anchor=north west] (s1) at (.15,-7.80) {\textbf{1 Position}\\Fixed time of the attack?};
+\node[step=d,anchor=north west] (s2) at (.15,-8.90) {\textbf{2 Target, date, length}\\Do they reveal the attack?};
+\node[step=d,anchor=north west] (s8) at (.15,-10.00) {\textbf{8 Clocks}\\Do the sources agree?};
+\node[step=d,anchor=north west] (s3) at (4.75,-7.80) {\textbf{3 Simple baselines}\\Is learning needed?};
+\node[step=d,anchor=north west] (s4) at (4.75,-8.90) {\textbf{4 Moved label}\\Is the score 0.5 without attack?};
+\node[step=d,anchor=north west] (s5) at (4.75,-10.00) {\textbf{5 Removed evidence}\\What does the detector use?};
+\node[step=d,anchor=north west] (s6) at (9.35,-7.80) {\textbf{6 Legitimate actions}\\Do operators raise alarms?};
+\node[step=d,anchor=north west,dashed] (s7) at (9.35,-8.90) {\textbf{7 Exchanged backgrounds}\\Action or recording learned?};
+\node[step=d,anchor=north west,dashed] (s9) at (9.35,-10.00) {\textbf{Damaged telemetry}\\Which source is needed?};
+\begin{scope}[on background layer]\node[draw=d,fill=d!6,rounded corners=3pt,line width=.6pt,inner xsep=4pt,inner ysep=4pt,fit=(h1)(s8)(s9)] (D) {};\end{scope}
+% E
+\node[stage=ink] at (0,-11.60) {E\quad Outcome};
+\node[box=ink,text width=3.95cm,anchor=north west,minimum height=1.15cm] (o1) at (0,-11.90) {\textbf{Audit table}\\Pass or failure of each step};
+\node[box=ink,text width=3.95cm,anchor=north west,minimum height=1.15cm] (o2) at (4.72,-11.90) {\textbf{Claims}\\What the recording can support};
+\node[box=ink,text width=3.95cm,anchor=north west,minimum height=1.15cm] (o3) at (9.44,-11.90) {\textbf{Design rules}\\How to record the next data set};
+\begin{scope}[on background layer]
+\foreach \n/\k/\m/\e in {GA/a/d1/d2,GB/b/p/q,GC/c/s/l} \node[draw=\k!60,fill=\k!3,rounded corners=3pt,line width=.45pt,inner sep=4pt,fit=(\m)(\e)] (\n) {};
+\end{scope}
+\foreach \u/\v in {GA/GB,GB/GC,GC/D} \draw[fl,line width=1.1pt] (6.9,0|-\u.south)--(6.9,0|-\v.north);
+\draw[fl] (GA.west)--++(-.35,0)|-node[pos=.25,rotate=90,above,font=\scriptsize]{steps that need no detector} (D.west);
+\foreach \o in {o1,o2,o3} \draw[fl] (\o.north|-D.south)--(\o.north);
+\node[anchor=north west,font=\scriptsize] at (0,-13.35) {Dashed boxes: simulated changes of the recordings.};
+\end{tikzpicture}
+\end{document}

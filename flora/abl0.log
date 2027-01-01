@@ -1,0 +1,32 @@
+{"fold": "CVE-2016-5195", "var": "all", "found": 8, "n": 8, "fa": 0, "h": 7.020833333333333}
+{"fold": "CVE-2016-5195", "var": "no client", "found": 8, "n": 8, "fa": 0, "h": 7.020833333333333}
+{"fold": "CVE-2016-5195", "var": "no failed", "found": 8, "n": 8, "fa": 0, "h": 7.020833333333333}
+{"fold": "CVE-2016-5195", "var": "no variety", "found": 8, "n": 8, "fa": 1, "h": 7.020833333333333}
+{"fold": "CVE-2016-5195", "var": "no program start", "found": 8, "n": 8, "fa": 0, "h": 7.020833333333333}
+{"fold": "CVE-2016-5195", "var": "only program start", "found": 8, "n": 8, "fa": 5, "h": 7.020833333333333}
+{"fold": "CVE-2016-5195", "var": "only client", "found": 1, "n": 8, "fa": 6, "h": 7.020833333333333}
+{"fold": "CVE-2016-5195", "var": "only failed+variety", "found": 6, "n": 8, "fa": 7, "h": 7.020833333333333}
+{"fold": "CVE-2017-1000112", "var": "all", "found": 8, "n": 8, "fa": 2, "h": 7.020833333333333}
+{"fold": "CVE-2017-1000112", "var": "no client", "found": 8, "n": 8, "fa": 1, "h": 7.020833333333333}
+{"fold": "CVE-2017-1000112", "var": "no failed", "found": 8, "n": 8, "fa": 2, "h": 7.020833333333333}
+{"fold": "CVE-2017-1000112", "var": "no variety", "found": 8, "n": 8, "fa": 3, "h": 7.020833333333333}
+{"fold": "CVE-2017-1000112", "var": "no program start", "found": 8, "n": 8, "fa": 3, "h": 7.020833333333333}
+{"fold": "CVE-2017-1000112", "var": "only program start", "found": 8, "n": 8, "fa": 5, "h": 7.020833333333333}
+{"fold": "CVE-2017-1000112", "var": "only client", "found": 0, "n": 8, "fa": 8, "h": 7.020833333333333}
+{"fold": "CVE-2017-1000112", "var": "only failed+variety", "found": 5, "n": 8, "fa": 6, "h": 7.020833333333333}
+{"fold": "CVE-2017-16995", "var": "all", "found": 8, "n": 8, "fa": 0, "h": 7.022222222222222}
+{"fold": "CVE-2017-16995", "var": "no client", "found": 8, "n": 8, "fa": 0, "h": 7.022222222222222}
+{"fold": "CVE-2017-16995", "var": "no failed", "found": 8, "n": 8, "fa": 0, "h": 7.022222222222222}
+{"fold": "CVE-2017-16995", "var": "no variety", "found": 8, "n": 8, "fa": 0, "h": 7.022222222222222}
+{"fold": "CVE-2017-16995", "var": "no program start", "found": 8, "n": 8, "fa": 0, "h": 7.022222222222222}
+{"fold": "CVE-2017-16995", "var": "only program start", "found": 8, "n": 8, "fa": 5, "h": 7.022222222222222}
+{"fold": "CVE-2017-16995", "var": "only client", "found": 1, "n": 8, "fa": 9, "h": 7.022222222222222}
+{"fold": "CVE-2017-16995", "var": "only failed+variety", "found": 6, "n": 8, "fa": 12, "h": 7.022222222222222}
+{"fold": "CVE-2019-5736", "var": "all", "found": 8, "n": 8, "fa": 1, "h": 7.019444444444445}
+{"fold": "CVE-2019-5736", "var": "no client", "found": 8, "n": 8, "fa": 1, "h": 7.019444444444445}
+{"fold": "CVE-2019-5736", "var": "no failed", "found": 8, "n": 8, "fa": 1, "h": 7.019444444444445}
+{"fold": "CVE-2019-5736", "var": "no variety", "found": 8, "n": 8, "fa": 0, "h": 7.019444444444445}
+{"fold": "CVE-2019-5736", "var": "no program start", "found": 8, "n": 8, "fa": 0, "h": 7.019444444444445}
+{"fold": "CVE-2019-5736", "var": "only program start", "found": 8, "n": 8, "fa": 5, "h": 7.019444444444445}
+{"fold": "CVE-2019-5736", "var": "only client", "found": 0, "n": 8, "fa": 3, "h": 7.019444444444445}
+{"fold": "CVE-2019-5736", "var": "only failed+variety", "found": 1, "n": 8, "fa": 6, "h": 7.019444444444445}

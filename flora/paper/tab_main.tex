@@ -1,0 +1,14 @@
+\begin{tabular}{lccccccc}
+\toprule
+ & \multicolumn{5}{c}{Unseen exploit} & Unseen & Program-start\\
+\cmidrule(lr){2-6}
+Detector & Found & 95\% interval & False/h & AUROC & Null & scenario & calls removed\\
+\midrule
+One-line rule & 61 & 0.87--0.98 & 0.00 & 0.890 & 0.500 & 61 & 0\\
+Unseen calls & 61 & 0.87--0.98 & 0.61 & 0.911 & 0.478 & 61 & 61\\
+Isolation forest & 5 & 0.03--0.17 & 0.77 & 0.709 & 0.456 & 3 & 0\\
+Logistic regression & 61 & 0.87--0.98 & 0.98 & 0.911 & 0.560 & 60 & 61\\
+Random forest & 61 & 0.87--0.98 & 0.09 & 0.905 & 0.495 & 61 & 61\\
+STIDE & 61 & 0.87--0.98 & 0.71 & 0.907 & 0.485 & 61 & --\\
+\bottomrule
+\end{tabular}
