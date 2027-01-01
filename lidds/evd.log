@@ -1,0 +1,18 @@
+81 call names
+Bruteforce_CWE-307 calls in training 36 execve in training False
+CVE-2012-2122 calls in training 30 execve in training False
+CVE-2014-0160 calls in training 36 execve in training False
+CVE-2020-23839 calls in training 50 execve in training False
+CWE-89-SQL-injection calls in training 59 execve in training False
+Bruteforce_CWE-307 first window, attack recording or attack-free recording: AUROC 0.604 129
+CVE-2012-2122 first window, attack recording or attack-free recording: AUROC 0.505 113
+CVE-2014-0160 first window, attack recording or attack-free recording: AUROC 0.613 105
+CVE-2020-23839 first window, attack recording or attack-free recording: AUROC 0.917 120
+CWE-89-SQL-injection first window, attack recording or attack-free recording: AUROC 0.569 119
+
+## clean drop
+rule       30s 0/619 0.00-0.01 end 0 FA/h 0.00 null 0 | Bruteforce_CW:0/139,0.0,0.50,0.50 CVE-2012-2122:0/120,0.0,0.50,0.50 CVE-2014-0160:0/120,0.0,0.50,0.50 CVE-2020-2383:0/120,0.0,0.50,0.50 CWE-89-SQL-in:0/120,0.0,0.50,0.50
+unseen     30s 360/619 0.54-0.62 end 360 FA/h 0.14 null 3 | Bruteforce_CW:0/139,0.0,0.50,0.50 CVE-2012-2122:120/120,0.3,0.85,0.51 CVE-2014-0160:0/120,0.0,0.50,0.50 CVE-2020-2383:120/120,0.4,0.61,0.50 CWE-89-SQL-in:120/120,0.0,0.67,0.50
+isolation  30s 25/619 0.03-0.06 end 25 FA/h 0.16 null 0 | Bruteforce_CW:0/139,0.0,0.76,0.65 CVE-2012-2122:0/120,0.0,0.83,0.83 CVE-2014-0160:0/120,0.0,0.61,0.65 CVE-2020-2383:0/120,0.0,0.75,0.71 CWE-89-SQL-in:25/120,0.8,0.71,0.80
+logistic   30s 271/619 0.40-0.48 end 294 FA/h 33.74 null 133 | Bruteforce_CW:76/139,2.8,0.62,0.60 CVE-2012-2122:43/120,47.1,0.23,0.75 CVE-2014-0160:30/120,32.3,0.63,0.36 CVE-2020-2383:88/120,83.0,0.52,0.42 CWE-89-SQL-in:34/120,1.3,0.34,0.61
+forest     30s 1/619 0.00-0.01 end 1 FA/h 0.00 null 0 | Bruteforce_CW:1/139,0.0,0.77,0.59 CVE-2012-2122:0/120,0.0,0.87,0.85 CVE-2014-0160:0/120,0.0,0.65,0.42 CVE-2020-2383:0/120,0.0,0.78,0.69 CWE-89-SQL-in:0/120,0.0,0.79,0.53

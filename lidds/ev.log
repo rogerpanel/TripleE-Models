@@ -1,0 +1,32 @@
+81 call names
+Bruteforce_CWE-307 calls in training 38 execve in training False
+CVE-2012-2122 calls in training 31 execve in training False
+CVE-2014-0160 calls in training 38 execve in training False
+CVE-2020-23839 calls in training 53 execve in training False
+CWE-89-SQL-injection calls in training 62 execve in training False
+Bruteforce_CWE-307 first window, attack recording or attack-free recording: AUROC 0.603 129
+CVE-2012-2122 first window, attack recording or attack-free recording: AUROC 0.507 113
+CVE-2014-0160 first window, attack recording or attack-free recording: AUROC 0.607 105
+CVE-2020-23839 first window, attack recording or attack-free recording: AUROC 0.916 120
+CWE-89-SQL-injection first window, attack recording or attack-free recording: AUROC 0.563 119
+
+## clean 
+rule       30s 120/619 0.16-0.23 end 120 FA/h 0.00 null 0 | Bruteforce_CW:0/139,0.0,0.50,0.50 CVE-2012-2122:0/120,0.0,0.50,0.50 CVE-2014-0160:0/120,0.0,0.50,0.50 CVE-2020-2383:120/120,0.0,0.62,0.50 CWE-89-SQL-in:0/120,0.0,0.50,0.50
+unseen     30s 360/619 0.54-0.62 end 360 FA/h 0.14 null 3 | Bruteforce_CW:0/139,0.0,0.50,0.50 CVE-2012-2122:120/120,0.3,0.85,0.51 CVE-2014-0160:0/120,0.0,0.50,0.50 CVE-2020-2383:120/120,0.4,0.61,0.50 CWE-89-SQL-in:120/120,0.0,0.67,0.50
+isolation  30s 29/619 0.03-0.07 end 29 FA/h 0.69 null 20 | Bruteforce_CW:0/139,0.0,0.77,0.65 CVE-2012-2122:0/120,0.0,0.83,0.84 CVE-2014-0160:0/120,0.0,0.61,0.64 CVE-2020-2383:0/120,0.0,0.71,0.71 CWE-89-SQL-in:29/120,3.5,0.71,0.81
+logistic   30s 273/619 0.40-0.48 end 291 FA/h 24.71 null 87 | Bruteforce_CW:79/139,3.3,0.62,0.58 CVE-2012-2122:49/120,5.3,0.27,0.43 CVE-2014-0160:28/120,23.0,0.63,0.35 CVE-2020-2383:89/120,83.1,0.50,0.41 CWE-89-SQL-in:28/120,6.2,0.32,0.50
+forest     30s 112/619 0.15-0.21 end 112 FA/h 1.49 null 0 | Bruteforce_CW:69/139,5.2,0.78,0.58 CVE-2012-2122:0/120,0.0,0.86,0.85 CVE-2014-0160:20/120,0.0,0.66,0.39 CVE-2020-2383:23/120,2.2,0.81,0.65 CWE-89-SQL-in:0/120,0.0,0.80,0.50
+
+## loss50 
+rule       30s 96/619 0.13-0.19 end 96 FA/h 0.00 null 0 | Bruteforce_CW:0/139,0.0,0.50,0.50 CVE-2012-2122:0/120,0.0,0.50,0.50 CVE-2014-0160:0/120,0.0,0.50,0.50 CVE-2020-2383:96/120,0.0,0.59,0.50 CWE-89-SQL-in:0/120,0.0,0.50,0.50
+unseen     30s 360/619 0.54-0.62 end 360 FA/h 0.14 null 3 | Bruteforce_CW:0/139,0.0,0.50,0.50 CVE-2012-2122:120/120,0.3,0.84,0.51 CVE-2014-0160:0/120,0.0,0.50,0.50 CVE-2020-2383:120/120,0.4,0.61,0.50 CWE-89-SQL-in:120/120,0.0,0.67,0.50
+isolation  30s 31/619 0.04-0.07 end 31 FA/h 0.69 null 20 | Bruteforce_CW:0/139,0.0,0.74,0.53 CVE-2012-2122:0/120,0.0,0.84,0.77 CVE-2014-0160:0/120,0.0,0.62,0.55 CVE-2020-2383:0/120,0.0,0.74,0.71 CWE-89-SQL-in:31/120,3.5,0.60,0.74
+logistic   30s 456/619 0.70-0.77 end 471 FA/h 71.25 null 213 | Bruteforce_CW:124/139,78.4,0.57,0.54 CVE-2012-2122:92/120,54.8,0.32,0.47 CVE-2014-0160:85/120,74.5,0.60,0.43 CVE-2020-2383:79/120,82.2,0.51,0.45 CWE-89-SQL-in:76/120,65.8,0.34,0.47
+forest     30s 193/619 0.28-0.35 end 193 FA/h 23.34 null 87 | Bruteforce_CW:94/139,63.0,0.53,0.44 CVE-2012-2122:0/120,0.0,0.80,0.74 CVE-2014-0160:13/120,2.8,0.63,0.42 CVE-2020-2383:78/120,47.4,0.65,0.55 CWE-89-SQL-in:8/120,1.8,0.55,0.36
+
+## loss90 
+rule       30s 28/619 0.03-0.06 end 28 FA/h 0.00 null 0 | Bruteforce_CW:0/139,0.0,0.50,0.50 CVE-2012-2122:0/120,0.0,0.50,0.50 CVE-2014-0160:0/120,0.0,0.50,0.50 CVE-2020-2383:28/120,0.0,0.53,0.50 CWE-89-SQL-in:0/120,0.0,0.50,0.50
+unseen     30s 335/619 0.50-0.58 end 335 FA/h 0.12 null 3 | Bruteforce_CW:0/139,0.0,0.50,0.50 CVE-2012-2122:120/120,0.3,0.79,0.51 CVE-2014-0160:0/120,0.0,0.50,0.50 CVE-2020-2383:95/120,0.3,0.59,0.50 CWE-89-SQL-in:120/120,0.0,0.62,0.50
+isolation  30s 42/619 0.05-0.09 end 42 FA/h 0.78 null 20 | Bruteforce_CW:0/139,0.0,0.46,0.49 CVE-2012-2122:0/120,0.0,0.80,0.64 CVE-2014-0160:0/120,0.0,0.60,0.47 CVE-2020-2383:0/120,0.0,0.73,0.72 CWE-89-SQL-in:42/120,3.9,0.41,0.51
+logistic   30s 576/619 0.91-0.95 end 577 FA/h 87.31 null 458 | Bruteforce_CW:138/139,89.9,0.61,0.52 CVE-2012-2122:119/120,88.6,0.42,0.50 CVE-2014-0160:116/120,87.3,0.52,0.44 CVE-2020-2383:84/120,83.0,0.47,0.49 CWE-89-SQL-in:119/120,87.9,0.44,0.46
+forest     30s 272/619 0.40-0.48 end 272 FA/h 39.49 null 204 | Bruteforce_CW:128/139,87.1,0.38,0.39 CVE-2012-2122:0/120,0.0,0.67,0.57 CVE-2014-0160:21/120,21.8,0.60,0.45 CVE-2020-2383:120/120,85.9,0.60,0.52 CWE-89-SQL-in:3/120,0.2,0.52,0.36

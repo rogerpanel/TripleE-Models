@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the paper."
+title: "What Intrusion Detectors Really Learn: An Audit Protocol for Attack Recordings (code and scores)"
+authors:
+  - family-names: Anaedevha
+    given-names: Roger Nick
+    email: roger@robustidps.ai
+  - family-names: Trofimov
+    given-names: Alexander Gennadievich
+    email: agtrofimov@mephi.ru

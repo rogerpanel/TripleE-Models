@@ -1,0 +1,5 @@
+# Ablation and calibration (requested by the author; written 30 December 2026 before these scores)
+
+- Ablation of evidence: the forest is trained again after a group of features is left out, or with one group only. First data set (unseen exploit): all; without client log; without failed calls; without number of different calls; without program-start calls; only program-start calls; only client log; only failed calls and number of different calls. Second data set (unseen scenario): the same without the client log. Same splits, threshold rule and metrics as before.
+- Calibration: probability of the forest (maximum over containers) against the share of attack windows, 10 bins of equal width, expected calibration error (ECE) and Brier score, on the held-out runs. The same probabilities for the eight command sequences of the long recording. Attack windows are rare, so the ECE over all windows is dominated by quiet windows. We therefore also report the share of attacks among windows with a probability of at least 0.5.
+- Everything is reported whatever it shows. Exploratory.

@@ -1,0 +1,36 @@
+81 call names
+Bruteforce_CWE-307 calls in training 38 execve in training False
+CVE-2012-2122 calls in training 31 execve in training False
+CVE-2014-0160 calls in training 38 execve in training False
+CVE-2020-23839 calls in training 53 execve in training False
+CWE-89-SQL-injection calls in training 62 execve in training False
+{"fold": "Bruteforce_CWE-307", "var": "all", "found": 69, "n": 139, "fa": 51, "h": 9.740259142716729}
+{"fold": "Bruteforce_CWE-307", "var": "no failed", "found": 75, "n": 139, "fa": 86, "h": 9.740259142716729}
+{"fold": "Bruteforce_CWE-307", "var": "no variety", "found": 66, "n": 139, "fa": 59, "h": 9.740259142716729}
+{"fold": "Bruteforce_CWE-307", "var": "no program start", "found": 16, "n": 139, "fa": 6, "h": 9.740259142716729}
+{"fold": "Bruteforce_CWE-307", "var": "only program start", "found": 72, "n": 139, "fa": 92, "h": 9.740259142716729}
+{"fold": "Bruteforce_CWE-307", "var": "only failed+variety", "found": 118, "n": 139, "fa": 16, "h": 9.740259142716729}
+{"fold": "CVE-2012-2122", "var": "all", "found": 0, "n": 120, "fa": 0, "h": 9.694337871339592}
+{"fold": "CVE-2012-2122", "var": "no failed", "found": 0, "n": 120, "fa": 0, "h": 9.694337871339592}
+{"fold": "CVE-2012-2122", "var": "no variety", "found": 13, "n": 120, "fa": 0, "h": 9.694337871339592}
+{"fold": "CVE-2012-2122", "var": "no program start", "found": 0, "n": 120, "fa": 0, "h": 9.694337871339592}
+{"fold": "CVE-2012-2122", "var": "only program start", "found": 0, "n": 120, "fa": 0, "h": 9.694337871339592}
+{"fold": "CVE-2012-2122", "var": "only failed+variety", "found": 102, "n": 120, "fa": 75, "h": 9.694337871339592}
+{"fold": "CVE-2014-0160", "var": "all", "found": 20, "n": 120, "fa": 0, "h": 9.561407653821846}
+{"fold": "CVE-2014-0160", "var": "no failed", "found": 30, "n": 120, "fa": 0, "h": 9.561407653821846}
+{"fold": "CVE-2014-0160", "var": "no variety", "found": 20, "n": 120, "fa": 0, "h": 9.561407653821846}
+{"fold": "CVE-2014-0160", "var": "no program start", "found": 0, "n": 120, "fa": 0, "h": 9.561407653821846}
+{"fold": "CVE-2014-0160", "var": "only program start", "found": 0, "n": 120, "fa": 0, "h": 9.561407653821846}
+{"fold": "CVE-2014-0160", "var": "only failed+variety", "found": 49, "n": 120, "fa": 420, "h": 9.561407653821846}
+{"fold": "CVE-2020-23839", "var": "all", "found": 23, "n": 120, "fa": 22, "h": 10.179899748961136}
+{"fold": "CVE-2020-23839", "var": "no failed", "found": 27, "n": 120, "fa": 25, "h": 10.179899748961136}
+{"fold": "CVE-2020-23839", "var": "no variety", "found": 24, "n": 120, "fa": 23, "h": 10.179899748961136}
+{"fold": "CVE-2020-23839", "var": "no program start", "found": 0, "n": 120, "fa": 0, "h": 10.179899748961136}
+{"fold": "CVE-2020-23839", "var": "only program start", "found": 27, "n": 120, "fa": 61, "h": 10.179899748961136}
+{"fold": "CVE-2020-23839", "var": "only failed+variety", "found": 76, "n": 120, "fa": 100, "h": 10.179899748961136}
+{"fold": "CWE-89-SQL-injection", "var": "all", "found": 0, "n": 120, "fa": 0, "h": 9.750937710139485}
+{"fold": "CWE-89-SQL-injection", "var": "no failed", "found": 0, "n": 120, "fa": 0, "h": 9.750937710139485}
+{"fold": "CWE-89-SQL-injection", "var": "no variety", "found": 13, "n": 120, "fa": 1, "h": 9.750937710139485}
+{"fold": "CWE-89-SQL-injection", "var": "no program start", "found": 0, "n": 120, "fa": 0, "h": 9.750937710139485}
+{"fold": "CWE-89-SQL-injection", "var": "only program start", "found": 16, "n": 120, "fa": 1, "h": 9.750937710139485}
+{"fold": "CWE-89-SQL-injection", "var": "only failed+variety", "found": 24, "n": 120, "fa": 58, "h": 9.750937710139485}
