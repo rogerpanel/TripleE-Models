@@ -1,0 +1,32 @@
+{"fold": "CVE-2016-9793", "var": "all", "found": 8, "n": 8, "fa": 1, "h": 7.023611111111111}
+{"fold": "CVE-2016-9793", "var": "no client", "found": 8, "n": 8, "fa": 0, "h": 7.023611111111111}
+{"fold": "CVE-2016-9793", "var": "no failed", "found": 8, "n": 8, "fa": 0, "h": 7.023611111111111}
+{"fold": "CVE-2016-9793", "var": "no variety", "found": 8, "n": 8, "fa": 0, "h": 7.023611111111111}
+{"fold": "CVE-2016-9793", "var": "no program start", "found": 8, "n": 8, "fa": 1, "h": 7.023611111111111}
+{"fold": "CVE-2016-9793", "var": "only program start", "found": 8, "n": 8, "fa": 0, "h": 7.023611111111111}
+{"fold": "CVE-2016-9793", "var": "only client", "found": 0, "n": 8, "fa": 5, "h": 7.023611111111111}
+{"fold": "CVE-2016-9793", "var": "only failed+variety", "found": 6, "n": 8, "fa": 14, "h": 7.023611111111111}
+{"fold": "CVE-2017-16939", "var": "all", "found": 8, "n": 8, "fa": 1, "h": 7.019444444444445}
+{"fold": "CVE-2017-16939", "var": "no client", "found": 8, "n": 8, "fa": 1, "h": 7.019444444444445}
+{"fold": "CVE-2017-16939", "var": "no failed", "found": 8, "n": 8, "fa": 1, "h": 7.019444444444445}
+{"fold": "CVE-2017-16939", "var": "no variety", "found": 8, "n": 8, "fa": 1, "h": 7.019444444444445}
+{"fold": "CVE-2017-16939", "var": "no program start", "found": 8, "n": 8, "fa": 3, "h": 7.019444444444445}
+{"fold": "CVE-2017-16939", "var": "only program start", "found": 8, "n": 8, "fa": 0, "h": 7.019444444444445}
+{"fold": "CVE-2017-16939", "var": "only client", "found": 0, "n": 8, "fa": 10, "h": 7.019444444444445}
+{"fold": "CVE-2017-16939", "var": "only failed+variety", "found": 7, "n": 8, "fa": 17, "h": 7.019444444444445}
+{"fold": "CVE-2017-7308", "var": "all", "found": 8, "n": 8, "fa": 0, "h": 7.020833333333333}
+{"fold": "CVE-2017-7308", "var": "no client", "found": 8, "n": 8, "fa": 0, "h": 7.020833333333333}
+{"fold": "CVE-2017-7308", "var": "no failed", "found": 8, "n": 8, "fa": 0, "h": 7.020833333333333}
+{"fold": "CVE-2017-7308", "var": "no variety", "found": 8, "n": 8, "fa": 0, "h": 7.020833333333333}
+{"fold": "CVE-2017-7308", "var": "no program start", "found": 8, "n": 8, "fa": 0, "h": 7.020833333333333}
+{"fold": "CVE-2017-7308", "var": "only program start", "found": 8, "n": 8, "fa": 0, "h": 7.020833333333333}
+{"fold": "CVE-2017-7308", "var": "only client", "found": 0, "n": 8, "fa": 4, "h": 7.020833333333333}
+{"fold": "CVE-2017-7308", "var": "only failed+variety", "found": 6, "n": 8, "fa": 12, "h": 7.020833333333333}
+{"fold": "CVE-2022-0492", "var": "all", "found": 5, "n": 8, "fa": 0, "h": 7.009722222222222}
+{"fold": "CVE-2022-0492", "var": "no client", "found": 5, "n": 8, "fa": 0, "h": 7.009722222222222}
+{"fold": "CVE-2022-0492", "var": "no failed", "found": 5, "n": 8, "fa": 0, "h": 7.009722222222222}
+{"fold": "CVE-2022-0492", "var": "no variety", "found": 5, "n": 8, "fa": 0, "h": 7.009722222222222}
+{"fold": "CVE-2022-0492", "var": "no program start", "found": 5, "n": 8, "fa": 0, "h": 7.009722222222222}
+{"fold": "CVE-2022-0492", "var": "only program start", "found": 5, "n": 8, "fa": 0, "h": 7.009722222222222}
+{"fold": "CVE-2022-0492", "var": "only client", "found": 1, "n": 8, "fa": 9, "h": 7.009722222222222}
+{"fold": "CVE-2022-0492", "var": "only failed+variety", "found": 2, "n": 8, "fa": 8, "h": 7.009722222222222}
